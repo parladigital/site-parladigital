@@ -22,6 +22,7 @@ const translations: Record<Language, Record<string, string>> = {
     // Services
     'services.inbound': 'Inbound Marketing',
     'services.outbound': 'Outbound Marketing',
+    'services.paidtraffic': 'Tráfego Pago',
     'services.ura': 'URA & Whatsapp Chatbot',
     'services.sites': 'Sites & SEO',
     'services.frontends': 'Frontends M2M & IoT',
@@ -49,6 +50,7 @@ const translations: Record<Language, Record<string, string>> = {
     // Services
     'services.inbound': 'Inbound Marketing',
     'services.outbound': 'Outbound Marketing',
+    'services.paidtraffic': 'Paid Traffic',
     'services.ura': 'IVR & Whatsapp Chatbot',
     'services.sites': 'Websites & SEO',
     'services.frontends': 'M2M & IoT Frontends',
@@ -76,6 +78,7 @@ const translations: Record<Language, Record<string, string>> = {
     // Services
     'services.inbound': 'Inbound Marketing',
     'services.outbound': 'Outbound Marketing',
+    'services.paidtraffic': 'Tráfico Pago',
     'services.ura': 'IVR & Chatbot de Whatsapp',
     'services.sites': 'Sitios Web & SEO',
     'services.frontends': 'Frontends M2M & IoT',

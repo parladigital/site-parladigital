@@ -52,6 +52,11 @@ export const Footer = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/servicos/trafego-pago" className="hover:text-primary transition-colors">
+                  {t('services.paidtraffic')}
+                </Link>
+              </li>
+              <li>
                 <Link to="/servicos/ura-chatbot" className="hover:text-primary transition-colors">
                   {t('services.ura')}
                 </Link>

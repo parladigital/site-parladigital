@@ -45,6 +45,9 @@ export const Header = () => {
                   <Link to="/servicos/outbound-marketing">{t('services.outbound')}</Link>
                 </DropdownMenuItem>
                 <DropdownMenuItem asChild>
+                  <Link to="/servicos/trafego-pago">{t('services.paidtraffic')}</Link>
+                </DropdownMenuItem>
+                <DropdownMenuItem asChild>
                   <Link to="/servicos/ura-chatbot">{t('services.ura')}</Link>
                 </DropdownMenuItem>
                 <DropdownMenuItem asChild>

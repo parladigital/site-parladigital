@@ -2,10 +2,11 @@ import { Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { useLanguage } from '@/contexts/LanguageContext';
-import { ArrowRight, Target, Users, Zap, TrendingUp, MessageSquare, Code, Palette } from 'lucide-react';
+import { ArrowRight, Target, Users, Zap, TrendingUp, MessageSquare, Code, Palette, DollarSign } from 'lucide-react';
 import heroImage from '@/assets/hero-marketing-team.jpg';
 import inboundImage from '@/assets/inbound-marketing.jpg';
 import outboundImage from '@/assets/outbound-marketing.jpg';
+import paidAdsImage from '@/assets/paid-ads-dashboard.jpg';
 import chatbotImage from '@/assets/chatbot-service.jpg';
 import sitesImage from '@/assets/websites-seo.jpg';
 import iotImage from '@/assets/iot-frontend.jpg';
@@ -40,6 +41,13 @@ export default function Home() {
           icon: TrendingUp,
           link: '/servicos/outbound-marketing',
           image: outboundImage,
+        },
+        {
+          title: 'Tráfego Pago',
+          description: 'Campanhas de anúncios estratégicas no Google, Meta e LinkedIn para gerar leads qualificados e aumentar suas vendas.',
+          icon: DollarSign,
+          link: '/servicos/trafego-pago',
+          image: paidAdsImage,
         },
         {
           title: 'URA & Whatsapp Chatbot',
@@ -104,6 +112,13 @@ export default function Home() {
           image: outboundImage,
         },
         {
+          title: 'Paid Traffic',
+          description: 'Strategic advertising campaigns on Google, Meta, and LinkedIn to generate qualified leads and increase your sales.',
+          icon: DollarSign,
+          link: '/servicos/trafego-pago',
+          image: paidAdsImage,
+        },
+        {
           title: 'IVR & WhatsApp Chatbot',
           description: 'Automate and organize your company\'s customer service with quick responses, intelligent routing, and 24/7 availability.',
           icon: MessageSquare,
@@ -164,6 +179,13 @@ export default function Home() {
           icon: TrendingUp,
           link: '/servicos/outbound-marketing',
           image: outboundImage,
+        },
+        {
+          title: 'Tráfico Pago',
+          description: 'Campañas de anuncios estratégicas en Google, Meta y LinkedIn para generar leads calificados y aumentar sus ventas.',
+          icon: DollarSign,
+          link: '/servicos/trafego-pago',
+          image: paidAdsImage,
         },
         {
           title: 'IVR & Chatbot de WhatsApp',
