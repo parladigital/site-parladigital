@@ -231,7 +231,7 @@ export default function Home() {
     <div className="min-h-screen">
       {/* Hero Section */}
       <section className="relative bg-gradient-orange overflow-hidden">
-        <div className="absolute inset-0 bg-black/50 md:bg-black/40" />
+        <div className="absolute inset-0 bg-black/65 md:bg-black/55" />
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{ backgroundImage: `url(${heroImage})` }}
