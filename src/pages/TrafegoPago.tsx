@@ -382,16 +382,16 @@ const TrafegoPago = () => {
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
-      <section className="relative h-[500px] flex items-center justify-center text-center px-4">
+      <section className="relative h-[400px] sm:h-[500px] flex items-center justify-center text-center px-4">
         <div 
           className="absolute inset-0 bg-cover bg-center"
           style={{ backgroundImage: `url(${paidAdsImage})` }}
         >
           <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50" />
         </div>
-        <div className="relative z-10 max-w-4xl mx-auto text-white">
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">{t.hero.title}</h1>
-          <p className="text-xl md:text-2xl mb-8 text-gray-200">{t.hero.subtitle}</p>
+        <div className="relative z-10 max-w-4xl mx-auto text-white px-4">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 md:mb-6">{t.hero.title}</h1>
+          <p className="text-base sm:text-lg md:text-xl lg:text-2xl mb-6 md:mb-8 text-gray-200">{t.hero.subtitle}</p>
           <Button asChild size="lg" className="bg-primary hover:bg-primary/90">
             <Link to="/contato">{t.cta.button}</Link>
           </Button>
@@ -399,23 +399,23 @@ const TrafegoPago = () => {
       </section>
 
       {/* O que é Tráfego Pago */}
-      <section className="py-20 px-4 bg-background">
+      <section className="py-12 sm:py-16 md:py-20 px-4 bg-background">
         <div className="container mx-auto max-w-4xl">
-          <h2 className="text-3xl font-bold mb-6 text-center">{t.whatIs.title}</h2>
-          <p className="text-lg text-muted-foreground mb-4 leading-relaxed">
+          <h2 className="text-2xl sm:text-3xl font-bold mb-4 md:mb-6 text-center">{t.whatIs.title}</h2>
+          <p className="text-base sm:text-lg text-muted-foreground mb-4 leading-relaxed">
             {t.whatIs.description}
           </p>
-          <p className="text-lg text-muted-foreground leading-relaxed">
+          <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
             {t.whatIs.description2}
           </p>
         </div>
       </section>
 
       {/* Plataformas */}
-      <section className="py-20 px-4 bg-muted/30">
+      <section className="py-12 sm:py-16 md:py-20 px-4 bg-muted/30">
         <div className="container mx-auto max-w-6xl">
-          <h2 className="text-3xl font-bold mb-12 text-center">{t.platforms.title}</h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <h2 className="text-2xl sm:text-3xl font-bold mb-8 md:mb-12 text-center">{t.platforms.title}</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
             {t.platforms.items.map((platform, index) => (
               <Card key={index} className="border-2 hover:border-primary transition-colors">
                 <CardContent className="p-6">
@@ -431,10 +431,10 @@ const TrafegoPago = () => {
       </section>
 
       {/* Como trabalhamos */}
-      <section className="py-20 px-4 bg-background">
+      <section className="py-12 sm:py-16 md:py-20 px-4 bg-background">
         <div className="container mx-auto max-w-6xl">
-          <h2 className="text-3xl font-bold mb-12 text-center">{t.howWeWork.title}</h2>
-          <div className="grid md:grid-cols-3 gap-8">
+          <h2 className="text-2xl sm:text-3xl font-bold mb-8 md:mb-12 text-center">{t.howWeWork.title}</h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
             {t.howWeWork.pillars.map((pillar, index) => (
               <Card key={index} className="border-2">
                 <CardContent className="p-8">

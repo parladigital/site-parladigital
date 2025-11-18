@@ -24,7 +24,7 @@ export const Header = () => {
             <img 
               src={logo} 
               alt="Parla Digital" 
-              className="h-10 md:h-12 w-auto object-contain"
+              className="h-8 md:h-10 lg:h-12 w-auto object-contain"
             />
           </Link>
 
