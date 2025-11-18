@@ -7,7 +7,7 @@ import { fadeIn, staggerContainer } from "@/lib/animations";
 import chatbotImage from "@/assets/chatbot-service.jpg";
 
 const UraChatbot = () => {
-  const { t } = useLanguage();
+  const { language } = useLanguage();
 
   const content = {
     pt: {
@@ -153,8 +153,7 @@ const UraChatbot = () => {
     }
   };
 
-  const lang = t('lang') as 'pt' | 'en' | 'es';
-  const c = content[lang];
+  const c = content[language] || content.pt;
 
   return (
     <div className="min-h-screen">
