@@ -7,7 +7,7 @@ import { fadeIn, staggerContainer } from "@/lib/animations";
 import websitesImage from "@/assets/websites-seo.jpg";
 
 const SitesSeo = () => {
-  const { t } = useLanguage();
+  const { language } = useLanguage();
 
   const content = {
     pt: {
@@ -189,8 +189,7 @@ const SitesSeo = () => {
     }
   };
 
-  const lang = t('lang') as 'pt' | 'en' | 'es';
-  const c = content[lang];
+  const c = content[language] || content.pt;
 
   return (
     <div className="min-h-screen">
