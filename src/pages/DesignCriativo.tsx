@@ -67,15 +67,15 @@ export default function DesignCriativo() {
         initial="hidden"
         animate="visible"
         variants={fadeIn}
-        className="py-20 px-4 bg-gradient-to-br from-primary/10 via-background to-background"
+        className="py-12 sm:py-16 md:py-20 px-4 bg-gradient-to-br from-primary/10 via-background to-background"
       >
         <div className="container mx-auto max-w-6xl">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 items-center">
             <div>
-              <motion.h1 variants={fadeIn} className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+              <motion.h1 variants={fadeIn} className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-4 md:mb-6">
                 {t('services.design')}
               </motion.h1>
-              <motion.p variants={fadeIn} className="text-xl text-muted-foreground mb-8">
+              <motion.p variants={fadeIn} className="text-base sm:text-lg md:text-xl text-muted-foreground mb-6 md:mb-8">
                 {t('design.hero.subtitle')}
               </motion.p>
               <motion.div variants={fadeIn}>
@@ -101,7 +101,7 @@ export default function DesignCriativo() {
       </motion.section>
 
       {/* Categories */}
-      <section className="py-20 px-4">
+      <section className="py-12 sm:py-16 md:py-20 px-4">
         <div className="container mx-auto max-w-7xl">
           <motion.div
             initial="hidden"
@@ -121,7 +121,7 @@ export default function DesignCriativo() {
                           <Icon className="h-8 w-8 text-primary-foreground" />
                         </div>
                         <div>
-                          <CardTitle className="text-2xl">{t(category.titleKey)}</CardTitle>
+                          <CardTitle className="text-xl md:text-2xl">{t(category.titleKey)}</CardTitle>
                           <CardDescription className="text-base mt-1">
                             {t(category.descriptionKey)}
                           </CardDescription>
@@ -129,7 +129,7 @@ export default function DesignCriativo() {
                       </div>
                     </CardHeader>
                     <CardContent className="pt-6">
-                      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                         {category.services.map((service, sIndex) => (
                           <Link
                             key={sIndex}

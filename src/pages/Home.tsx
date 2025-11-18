@@ -262,16 +262,16 @@ export default function Home() {
       </section>
 
       {/* Services Section */}
-      <section id="servicos" className="py-20 bg-background">
-        <div className="container mx-auto px-4">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">{pageContent.whatWeDo}</h2>
-            <p className="text-lg text-muted-foreground max-w-3xl mx-auto">
+      <section id="servicos" className="py-12 sm:py-16 md:py-20 bg-background">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12 md:mb-16">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">{pageContent.whatWeDo}</h2>
+            <p className="text-base sm:text-lg text-muted-foreground max-w-3xl mx-auto">
               {pageContent.whatWeDoDesc}
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             {pageContent.services.map((service, index) => {
               const Icon = service.icon;
               return (
@@ -307,10 +307,10 @@ export default function Home() {
       </section>
 
       {/* Why Choose Section */}
-      <section className="py-20 bg-muted">
-        <div className="container mx-auto px-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">{pageContent.whyChoose}</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+      <section className="py-12 sm:py-16 md:py-20 bg-muted">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-8 md:mb-12">{pageContent.whyChoose}</h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 md:gap-8 max-w-4xl mx-auto">
             {pageContent.reasons.map((reason, index) => (
               <div key={index} className="flex items-start">
                 <div className="flex-shrink-0 mt-1">
@@ -318,7 +318,7 @@ export default function Home() {
                     <Users className="h-4 w-4 text-white" />
                   </div>
                 </div>
-                <p className="ml-4 text-lg">{reason}</p>
+                <p className="ml-4 text-base sm:text-lg">{reason}</p>
               </div>
             ))}
           </div>
@@ -326,15 +326,15 @@ export default function Home() {
       </section>
 
       {/* Testimonial Section */}
-      <section className="py-20 bg-background">
-        <div className="container mx-auto px-4">
+      <section className="py-12 sm:py-16 md:py-20 bg-background">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
             <div className="mb-8">
               <svg className="h-12 w-12 text-primary mx-auto" fill="currentColor" viewBox="0 0 32 32">
                 <path d="M9.352 4C4.456 7.456 1 13.12 1 19.36c0 5.088 3.072 8.064 6.624 8.064 3.36 0 5.856-2.688 5.856-5.856 0-3.168-2.208-5.472-5.088-5.472-.576 0-1.344.096-1.536.192.48-3.264 3.552-7.104 6.624-9.024L9.352 4zm16.512 0c-4.8 3.456-8.256 9.12-8.256 15.36 0 5.088 3.072 8.064 6.624 8.064 3.264 0 5.856-2.688 5.856-5.856 0-3.168-2.304-5.472-5.184-5.472-.576 0-1.248.096-1.44.192.48-3.264 3.456-7.104 6.528-9.024L25.864 4z" />
               </svg>
             </div>
-            <blockquote className="text-xl md:text-2xl mb-8 italic">
+            <blockquote className="text-lg sm:text-xl md:text-2xl mb-6 md:mb-8 italic">
               "{pageContent.testimonialText}"
             </blockquote>
             <div>
@@ -346,13 +346,13 @@ export default function Home() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-orange relative overflow-hidden">
+      <section className="py-12 sm:py-16 md:py-20 bg-gradient-orange relative overflow-hidden">
         <div className="absolute inset-0 bg-primary/90" />
-        <div className="relative container mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+        <div className="relative container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4">
             {pageContent.ctaTitle}
           </h2>
-          <p className="text-xl text-white/90 mb-8 max-w-2xl mx-auto">
+          <p className="text-base sm:text-lg md:text-xl text-white/90 mb-6 md:mb-8 max-w-2xl mx-auto">
             {pageContent.ctaSubtitle}
           </p>
           <Button size="lg" asChild className="bg-white text-primary hover:bg-white/90 shadow-lg">

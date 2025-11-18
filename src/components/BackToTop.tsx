@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react';
 import { ArrowUp } from 'lucide-react';
-import { Button } from '@/components/ui/button';
 
 export const BackToTop = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -23,16 +22,16 @@ export const BackToTop = () => {
   };
 
   return (
-    <Button
+    <button
       onClick={scrollToTop}
       className={`fixed bottom-24 right-6 md:bottom-28 md:right-8 z-40 
-                  rounded-full p-4 shadow-lg 
+                  bg-primary text-primary-foreground p-4 rounded-full 
+                  shadow-lg hover:shadow-xl hover:scale-110 
                   transition-all duration-300
                   ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10 pointer-events-none'}`}
-      size="icon"
       aria-label="Voltar ao topo"
     >
       <ArrowUp className="h-6 w-6" />
-    </Button>
+    </button>
   );
 };

@@ -126,15 +126,15 @@ const OutboundMarketing = () => {
         initial="hidden"
         animate="visible"
         variants={fadeIn}
-        className="relative bg-gradient-to-br from-primary/5 via-background to-accent/5 py-20 lg:py-32"
+        className="relative bg-gradient-to-br from-primary/5 via-background to-accent/5 py-12 sm:py-16 md:py-20 lg:py-32"
       >
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="space-y-6">
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 items-center">
+            <div className="space-y-4 md:space-y-6">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-foreground">
                 {c.hero.title}
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground">
+              <p className="text-base sm:text-lg md:text-xl text-muted-foreground">
                 {c.hero.subtitle}
               </p>
               <Link to="/contato">
@@ -155,8 +155,8 @@ const OutboundMarketing = () => {
       </motion.section>
 
       {/* What is Outbound Marketing */}
-      <section className="py-16 lg:py-24 bg-background">
-        <div className="container mx-auto px-4">
+      <section className="py-12 sm:py-16 md:py-20 lg:py-24 bg-background">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial="hidden"
             whileInView="visible"
@@ -164,13 +164,13 @@ const OutboundMarketing = () => {
             variants={fadeIn}
             className="max-w-4xl mx-auto space-y-6"
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-center mb-8">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-6 md:mb-8">
               {c.whatIs.title}
             </h2>
-            <p className="text-lg text-muted-foreground text-center">
+            <p className="text-base sm:text-lg text-muted-foreground text-center">
               {c.whatIs.description}
             </p>
-            <p className="text-lg text-muted-foreground text-center">
+            <p className="text-base sm:text-lg text-muted-foreground text-center">
               {c.whatIs.description2}
             </p>
           </motion.div>
@@ -178,14 +178,14 @@ const OutboundMarketing = () => {
       </section>
 
       {/* How We Work */}
-      <section className="py-16 lg:py-24 bg-muted/30">
-        <div className="container mx-auto px-4">
-          <motion.h2 
+      <section className="py-12 sm:py-16 md:py-20 lg:py-24 bg-muted/30">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <motion.h2
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeIn}
-            className="text-3xl md:text-4xl font-bold text-center mb-12"
+            className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-8 md:mb-12"
           >
             {c.howWeWork.title}
           </motion.h2>
@@ -194,7 +194,7 @@ const OutboundMarketing = () => {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
-            className="grid grid-cols-1 md:grid-cols-3 gap-8"
+            className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8"
           >
             {c.howWeWork.items.map((item, index) => {
               const Icon = item.icon;
@@ -202,11 +202,11 @@ const OutboundMarketing = () => {
                 <motion.div
                   key={index}
                   variants={fadeIn}
-                  className="bg-card p-8 rounded-lg shadow-lg border border-border hover:shadow-xl transition-shadow"
+                  className="bg-card p-6 md:p-8 rounded-lg shadow-lg border border-border hover:shadow-xl transition-shadow"
                 >
-                  <Icon className="w-12 h-12 text-primary mb-4" />
-                  <h3 className="text-xl font-bold mb-3">{item.title}</h3>
-                  <p className="text-muted-foreground">{item.description}</p>
+                  <Icon className="w-10 h-10 md:w-12 md:h-12 text-primary mb-4" />
+                  <h3 className="text-lg sm:text-xl font-bold mb-3">{item.title}</h3>
+                  <p className="text-sm sm:text-base text-muted-foreground">{item.description}</p>
                 </motion.div>
               );
             })}
@@ -215,8 +215,8 @@ const OutboundMarketing = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 lg:py-24 bg-gradient-to-r from-primary to-primary/80">
-        <div className="container mx-auto px-4 text-center">
+      <section className="py-12 sm:py-16 md:py-20 lg:py-24 bg-gradient-to-r from-primary to-primary/80">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial="hidden"
             whileInView="visible"
@@ -224,7 +224,7 @@ const OutboundMarketing = () => {
             variants={fadeIn}
             className="max-w-3xl mx-auto space-y-6"
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-primary-foreground">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-primary-foreground">
               {c.cta.title}
             </h2>
             <Link to="/contato">

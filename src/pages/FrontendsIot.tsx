@@ -183,15 +183,15 @@ const FrontendsIot = () => {
         initial="hidden"
         animate="visible"
         variants={fadeIn}
-        className="relative bg-gradient-to-br from-primary/5 via-background to-accent/5 py-20 lg:py-32"
+        className="relative bg-gradient-to-br from-primary/5 via-background to-accent/5 py-12 sm:py-16 md:py-20 lg:py-32"
       >
-        <div className="container mx-auto px-4">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div className="space-y-6">
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 items-center">
+            <div className="space-y-4 md:space-y-6">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-foreground">
                 {c.hero.title}
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground">
+              <p className="text-base sm:text-lg md:text-xl text-muted-foreground">
                 {c.hero.subtitle}
               </p>
               <Link to="/contato">
@@ -212,8 +212,8 @@ const FrontendsIot = () => {
       </motion.section>
 
       {/* What We Offer */}
-      <section className="py-16 lg:py-24 bg-background">
-        <div className="container mx-auto px-4">
+      <section className="py-12 sm:py-16 md:py-20 lg:py-24 bg-background">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial="hidden"
             whileInView="visible"
@@ -221,13 +221,13 @@ const FrontendsIot = () => {
             variants={fadeIn}
             className="max-w-4xl mx-auto space-y-6"
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-center mb-8">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-6 md:mb-8">
               {c.whatWeOffer.title}
             </h2>
-            <p className="text-lg text-muted-foreground text-center">
+            <p className="text-base sm:text-lg text-muted-foreground text-center">
               {c.whatWeOffer.description}
             </p>
-            <p className="text-lg text-muted-foreground text-center">
+            <p className="text-base sm:text-lg text-muted-foreground text-center">
               {c.whatWeOffer.description2}
             </p>
           </motion.div>
@@ -235,9 +235,9 @@ const FrontendsIot = () => {
       </section>
 
       {/* Advantages */}
-      <section className="py-16 lg:py-24 bg-muted/30">
-        <div className="container mx-auto px-4">
-          <motion.h2 
+      <section className="py-12 sm:py-16 md:py-20 lg:py-24 bg-muted/30">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <motion.h2
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
@@ -259,11 +259,11 @@ const FrontendsIot = () => {
                 <motion.div
                   key={index}
                   variants={fadeIn}
-                  className="bg-card p-8 rounded-lg shadow-lg border border-border hover:shadow-xl transition-shadow"
+                  className="bg-card p-6 md:p-8 rounded-lg shadow-lg border border-border hover:shadow-xl transition-shadow"
                 >
-                  <Icon className="w-12 h-12 text-primary mb-4" />
-                  <h3 className="text-xl font-bold mb-3">{item.title}</h3>
-                  <p className="text-muted-foreground">{item.description}</p>
+                  <Icon className="w-10 h-10 md:w-12 md:h-12 text-primary mb-4" />
+                  <h3 className="text-lg sm:text-xl font-bold mb-3">{item.title}</h3>
+                  <p className="text-sm sm:text-base text-muted-foreground">{item.description}</p>
                 </motion.div>
               );
             })}
@@ -272,8 +272,8 @@ const FrontendsIot = () => {
       </section>
 
       {/* Features */}
-      <section className="py-16 lg:py-24 bg-background">
-        <div className="container mx-auto px-4">
+      <section className="py-12 sm:py-16 md:py-20 lg:py-24 bg-background">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial="hidden"
             whileInView="visible"
@@ -281,10 +281,10 @@ const FrontendsIot = () => {
             variants={fadeIn}
             className="max-w-4xl mx-auto"
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-8 md:mb-12">
               {c.features.title}
             </h2>
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {c.features.items.map((feature, index) => (
                 <div key={index} className="flex items-start gap-3">
                   <CheckCircle className="w-6 h-6 text-primary flex-shrink-0 mt-0.5" />
@@ -297,8 +297,8 @@ const FrontendsIot = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 lg:py-24 bg-gradient-to-r from-primary to-primary/80">
-        <div className="container mx-auto px-4 text-center">
+      <section className="py-12 sm:py-16 md:py-20 lg:py-24 bg-gradient-to-r from-primary to-primary/80">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial="hidden"
             whileInView="visible"
@@ -306,7 +306,7 @@ const FrontendsIot = () => {
             variants={fadeIn}
             className="max-w-3xl mx-auto space-y-6"
           >
-            <h2 className="text-3xl md:text-4xl font-bold text-primary-foreground">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-primary-foreground">
               {c.cta.title}
             </h2>
             <Link to="/contato">
