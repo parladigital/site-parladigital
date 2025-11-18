@@ -377,7 +377,7 @@ const TrafegoPago = () => {
     }
   };
 
-  const t = content[language];
+  const t = content[language] || content.pt;
 
   return (
     <div className="min-h-screen">
