@@ -9,6 +9,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
+import logo from '@/assets/logo-parladigital.png';
 
 export const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -19,9 +20,12 @@ export const Header = () => {
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex items-center space-x-2">
-            <span className="text-2xl font-bold text-primary">Parla</span>
-            <span className="text-2xl font-bold text-foreground">Digital</span>
+          <Link to="/" className="flex items-center">
+            <img 
+              src={logo} 
+              alt="Parla Digital" 
+              className="h-10 md:h-12 w-auto object-contain"
+            />
           </Link>
 
           {/* Desktop Navigation */}
