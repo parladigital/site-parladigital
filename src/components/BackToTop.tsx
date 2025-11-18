@@ -26,13 +26,13 @@ export const BackToTop = () => {
     <Button
       onClick={scrollToTop}
       className={`fixed bottom-24 right-6 md:bottom-28 md:right-8 z-40 
-                  rounded-full p-3 shadow-lg 
+                  rounded-full p-4 shadow-lg 
                   transition-all duration-300
                   ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10 pointer-events-none'}`}
       size="icon"
       aria-label="Voltar ao topo"
     >
-      <ArrowUp className="h-5 w-5" />
+      <ArrowUp className="h-6 w-6" />
     </Button>
   );
 };

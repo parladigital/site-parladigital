@@ -147,8 +147,8 @@ export default function Contato() {
                       <Mail className="h-5 w-5 text-primary mt-1" />
                       <div>
                         <p className="font-medium">E-mail</p>
-                        <a href="mailto:comercial@parlacom.net" className="text-muted-foreground hover:text-primary">
-                          comercial@parlacom.net
+                        <a href="mailto:sales@parlacom.net" className="text-muted-foreground hover:text-primary">
+                          sales@parlacom.net
                         </a>
                       </div>
                     </div>

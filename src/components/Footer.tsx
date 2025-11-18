@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Facebook, Linkedin, Youtube, Instagram, MessageCircle } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
+import logo from '@/assets/logo-parladigital-footer.png';
 
 export const Footer = () => {
   const { t } = useLanguage();
@@ -11,9 +12,12 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Logo and description */}
           <div>
-            <div className="flex items-center space-x-2 mb-4">
-              <span className="text-2xl font-bold text-primary">Parla</span>
-              <span className="text-2xl font-bold">Digital</span>
+            <div className="mb-4">
+              <img 
+                src={logo} 
+                alt="Parla Digital" 
+                className="h-12 w-auto object-contain brightness-0 invert"
+              />
             </div>
             <p className="text-sm text-background/80 mb-4">
               Agência de marketing digital focada em resultados reais para o seu negócio.
