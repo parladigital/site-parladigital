@@ -7,6 +7,8 @@ import { LanguageProvider } from "./contexts/LanguageContext";
 import { AuthProvider } from "./contexts/AuthContext";
 import { Header } from "./components/Header";
 import { Footer } from "./components/Footer";
+import { WhatsAppButton } from "./components/WhatsAppButton";
+import { BackToTop } from "./components/BackToTop";
 import { ProtectedRoute } from "./components/admin/ProtectedRoute";
 import Home from "./pages/Home";
 import Sobre from "./pages/Sobre";
@@ -122,6 +124,8 @@ const App = () => (
                 </Routes>
               </main>
               <Footer />
+              <WhatsAppButton />
+              <BackToTop />
             </div>
           </BrowserRouter>
         </LanguageProvider>

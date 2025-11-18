@@ -231,27 +231,27 @@ export default function Home() {
     <div className="min-h-screen">
       {/* Hero Section */}
       <section className="relative bg-gradient-orange overflow-hidden">
-        <div className="absolute inset-0 bg-black/40" />
+        <div className="absolute inset-0 bg-black/50 md:bg-black/40" />
         <div 
-          className="absolute inset-0 bg-cover bg-center"
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{ backgroundImage: `url(${heroImage})` }}
         />
-        <div className="relative container mx-auto px-4 py-24 md:py-32">
+        <div className="relative container mx-auto px-4 py-16 md:py-24 lg:py-32">
           <div className="max-w-3xl">
-            <h1 className="text-4xl md:text-6xl font-bold text-white mb-6">
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 md:mb-6">
               {t('hero.title')}
             </h1>
-            <p className="text-xl md:text-2xl text-white/90 mb-8">
+            <p className="text-lg sm:text-xl md:text-2xl text-white/90 mb-6 md:mb-8">
               {t('hero.subtitle')}
             </p>
-            <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" asChild className="bg-white text-primary hover:bg-white/90">
+            <div className="flex flex-col sm:flex-row gap-3 sm:gap-4">
+              <Button size="lg" asChild className="w-full sm:w-auto bg-white text-primary hover:bg-white/90">
                 <Link to="/contato">
                   {t('hero.cta.primary')}
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </Link>
               </Button>
-              <Button size="lg" variant="outline" asChild className="bg-transparent text-white border-white hover:bg-white/10">
+              <Button size="lg" variant="outline" asChild className="w-full sm:w-auto bg-transparent text-white border-white hover:bg-white/10">
                 <Link to="#servicos">
                   {t('hero.cta.secondary')}
                 </Link>
