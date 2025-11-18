@@ -7,7 +7,7 @@ import { fadeIn, staggerContainer } from "@/lib/animations";
 import outboundImage from "@/assets/outbound-marketing.jpg";
 
 const OutboundMarketing = () => {
-  const { t } = useLanguage();
+  const { language } = useLanguage();
 
   const content = {
     pt: {
@@ -117,8 +117,7 @@ const OutboundMarketing = () => {
     }
   };
 
-  const lang = t('lang') as 'pt' | 'en' | 'es';
-  const c = content[lang];
+  const c = content[language] || content.pt;
 
   return (
     <div className="min-h-screen">

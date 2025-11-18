@@ -7,7 +7,7 @@ import { fadeIn, staggerContainer } from "@/lib/animations";
 import iotImage from "@/assets/iot-frontend.jpg";
 
 const FrontendsIot = () => {
-  const { t } = useLanguage();
+  const { language } = useLanguage();
 
   const content = {
     pt: {
@@ -174,8 +174,7 @@ const FrontendsIot = () => {
     }
   };
 
-  const lang = t('lang') as 'pt' | 'en' | 'es';
-  const c = content[lang];
+  const c = content[language] || content.pt;
 
   return (
     <div className="min-h-screen">
